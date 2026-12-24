@@ -10,6 +10,9 @@ The service exposes a Spring Boot REST API that retail managers can use to check
 
 ## Architecture
 
+For detailed component and sequence diagrams, see [architecture-diagrams.md](architecture-diagrams.md).
+For the editable Draw.io version, open [retail-ops-agent.drawio](retail-ops-agent.drawio).
+
 ```text
 Retail Manager
       |
